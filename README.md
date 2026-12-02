@@ -15,8 +15,8 @@ A Rails 8 blog application with articles and comments, user accounts with roles 
 
 ## Requirements
 
-- Ruby 3.4.3
-- Rails 8.0
+- Ruby 3.4.13
+- Rails 8.1
 - PostgreSQL
 
 ## Setup
